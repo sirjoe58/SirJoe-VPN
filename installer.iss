@@ -1,6 +1,6 @@
 [Setup]
 AppName=SirJoe VPN
-AppVersion=1.0
+AppVersion=1.1
 DefaultDirName={autopf}\SirJoe VPN
 DefaultGroupName=SirJoe VPN
 OutputDir=Output
